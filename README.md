@@ -1,6 +1,8 @@
 ## Hi there 👋
-
-<!--
+git remote add origin https://github.com/Ibrahimarshad584/Ibrahimarshad584.git
+git branch -M main
+git push -u origin main
+<!1--
 **Ibrahimarshad584/Ibrahimarshad584** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
